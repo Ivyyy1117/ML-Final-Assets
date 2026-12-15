@@ -47,17 +47,13 @@ Windows 用户解压课程包后，进入“代码”目录，双击“下载实
 - 双臂传方块基于 [ACT](https://github.com/tonyzhaozh/act)，训练示范可由课程代码中的 run_act.py data 生成。多物体拓展使用组内统一模型和 [robosuite](https://github.com/ARISE-Initiative/robosuite)。传方块的 ckpt 和多物体的 safetensors 分别用于 08 和 09 模块。
 
 <!--gallery-->
-## [在线查看实验结果与 16 段仿真录像](https://ivyyy1117.github.io/ML-Final-Assets/)
+## [实验方法、结果与仿真录像](https://ivyyy1117.github.io/ML-Final-Assets/)
 
-[方块抓取](https://ivyyy1117.github.io/ML-Final-Assets/#lift) · [三维推 T](https://ivyyy1117.github.io/ML-Final-Assets/#pusht) · [绕障、交接与多物体推送](https://ivyyy1117.github.io/ML-Final-Assets/#expansion)
-
-| 任务 | 主要结果 | 数据来源 |
+| 任务 | 实验设计与主要结果 | 数据表 |
 |---|---|---|
-| Lift | 20 条与 50 条示范训练的 ACT 均成功 30/30 | [基础实验](docs/lift.csv) · [数据增强](docs/augmentation.csv) |
-| PushT | 三维直训 ACT 64%，迁移 ACT 68%，Diffusion-CNN 74% | [三种策略共 150 场](docs/pusht.csv) |
-| 绕障推 T | 未对齐 4%，对齐 10%，微调与滤波 40% | [三组共 150 场](docs/obstacle.csv) |
-| 传方块与多物体 | 双臂交接 47/50，多物体保持达标 30/30 | 课堂展示汇总 |
+| Lift | [基础实验](https://ivyyy1117.github.io/ML-Final-Assets/#sec1.1) · 20、50 条示范均成功 30/30 | [示范数量与执行长度](docs/lift.csv) |
+| Lift | [数据增强](https://ivyyy1117.github.io/ML-Final-Assets/#sec1.2) · 新位置下，平移组 49/50，无增强组 44/50 | [36 组汇总](docs/augmentation.csv) |
+| PushT | [三维直训](https://ivyyy1117.github.io/ML-Final-Assets/#sec2.1) · [二维迁移](https://ivyyy1117.github.io/ML-Final-Assets/#sec2.2) · [三种策略比较](https://ivyyy1117.github.io/ML-Final-Assets/#sec2.3) | [恢复示范消融](docs/recovery.csv) · [150 场记录](docs/pusht.csv) |
+| Expansion | [绕障](https://ivyyy1117.github.io/ML-Final-Assets/#sec3.1) · [传方块](https://ivyyy1117.github.io/ML-Final-Assets/#sec3.2) · [多物体指令推送](https://ivyyy1117.github.io/ML-Final-Assets/#sec3.3) | [绕障](docs/obstacle.csv) · [传方块](docs/transfer.csv) · [多物体](docs/multi_object.csv) |
 
-[![Lift 仿真回放](docs/media/demo01.jpg)](https://ivyyy1117.github.io/ML-Final-Assets/#lift)
-
-离线查看可下载仓库 ZIP，解压后打开 `docs/index.html`。视频、图表和表格均使用相对路径。
+网页按课堂展示顺序列出数据来源、训练与测试设置、评价标准和结果。离线查看请解压仓库 ZIP，保留 docs 目录结构并打开 `docs/index.html`。
