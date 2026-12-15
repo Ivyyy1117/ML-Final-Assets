@@ -85,7 +85,7 @@ def install(stream, dest, meta):
 
 def run():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--module",choices=["all",*SPEC["packs"]],default="all")
+    parser.add_argument("--module",choices=["all","expansion",*SPEC["packs"]],default="all")
     parser.add_argument("--verify",action="store_true",help="仅校验，不下载")
     parser.add_argument("--offline",type=Path,help="手动下载的 ZIP 和原始 HDF5 所在目录")
     parser.add_argument("--dest",type=Path,default=ROOT,help="课程项目的代码目录")
@@ -94,7 +94,7 @@ def run():
     cache=args.offline or args.cache
     errors=[]
     for group,pack in SPEC["packs"].items():
-        if args.module not in ("all",group):
+        if args.module not in ("all",group) and not (args.module=="expansion" and group in ("obstacle","transfer","multi")):
             continue
         try:
             files=dict(pack["files"])

@@ -3055,7 +3055,53 @@
    "bytes": 97966606,
    "sha256": "9e8e81b08fa396fff15e0dc14917a7c886d06a61931577bdaff357141fdd1b18"
   },
-  "expansion": {
+  "transfer": {
+   "name": "04_Transfer_Cube.zip",
+   "files": {
+    "Expansion/08_Transfer_Cube/02_weights/act/dataset_stats.pkl": {
+     "bytes": 22966,
+     "sha256": "ce92522d6087d9341327611e4f7f35df7a6f19dc084893dab517ee38f5383d30"
+    },
+    "Expansion/08_Transfer_Cube/02_weights/act/policy_best.ckpt": {
+     "bytes": 336112647,
+     "sha256": "637b027ba8162964b1bd005cc9bff14010c5fb8a3c126c7723fbe80791c473e9"
+    }
+   },
+   "bytes": 336136021,
+   "sha256": "c500bc7905c3acce03dff893ce60b05a783a090640581f426d16f98d2555c14b"
+  },
+  "multi": {
+   "name": "05_Multi_Object.zip",
+   "files": {
+    "Expansion/09_Multi_Object/02_weights/push/best.safetensors": {
+     "bytes": 336703092,
+     "sha256": "21af95d91c2bb6b3367b71b9f83431c5d12b6e98c57f074e6e7864c7fc6bdb52"
+    },
+    "Expansion/09_Multi_Object/02_weights/push/config.json": {
+     "bytes": 1510,
+     "sha256": "3550686e483780063421eea185a0f808db817a917f13a53c3e7b372fb6527ed6"
+    },
+    "Expansion/09_Multi_Object/02_weights/push/policy_postprocessor.json": {
+     "bytes": 660,
+     "sha256": "9ca3b5a1986e8b6d4f41238446eb7b3637776853102ae7f9e8ba29700e6a2e66"
+    },
+    "Expansion/09_Multi_Object/02_weights/push/policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+     "bytes": 4204,
+     "sha256": "bc174a7436ff5075efebe7be7cece5e5d8430658cc9b5314fb8a652eab912d96"
+    },
+    "Expansion/09_Multi_Object/02_weights/push/policy_preprocessor.json": {
+     "bytes": 1145,
+     "sha256": "39af97ab0d52b54f441fce4925a27b97fd2c20c67f17099d0c63c4746d5169f5"
+    },
+    "Expansion/09_Multi_Object/02_weights/push/policy_preprocessor_step_3_normalizer_processor.safetensors": {
+     "bytes": 4204,
+     "sha256": "bc174a7436ff5075efebe7be7cece5e5d8430658cc9b5314fb8a652eab912d96"
+    }
+   },
+   "bytes": 336716191,
+   "sha256": "0716c5b47513b263d28bf05ebe078f8f7c5b22d1d16f0db893d254c5a5862b9c"
+  },
+  "obstacle": {
    "name": "03_Expansion.zip",
    "files": {
     "Expansion/07_ACT_Obstacle/aligned.pt": {
